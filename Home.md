@@ -9,3 +9,4 @@ Ideas:
 - Camera
 - Turn on the spot
 - 4x4, 2x4 or 2x2 Self balancing ?
+- Multi terrain (including flying ?)
