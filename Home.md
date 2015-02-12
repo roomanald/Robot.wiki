@@ -1,4 +1,4 @@
-Welcome to the Robot wiki!
+Welcome to the Rasp PI Robot wiki!
 
 Ideas:
 - Light seeking
