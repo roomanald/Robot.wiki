@@ -8,4 +8,4 @@ Ideas:
 - Area covering mode (hoover/lawn mower)
 - Camera
 - Turn on the spot
-- Self balancing 
+- 4x4, 2x4 or 2x2 Self balancing ?
