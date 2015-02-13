@@ -12,4 +12,3 @@ Ideas:
 - Multi terrain (including flying/water ?) propeller 
 - Walking? 
 - Picking up items http://www.technobotsonline.com/robotic-claw-heavy-duty.html
-- 
